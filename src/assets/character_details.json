@@ -868,11 +868,25 @@
     "element": "Anemo"
   },
   {
+    "id": 10000147,
+    "name": "Danica",
+    "rarity": 5,
+    "weapon": "Claymore",
+    "element": "Electro"
+  },
+  {
     "id": 10000148,
     "name": "Alyosha",
     "rarity": 4,
     "weapon": "Polearm",
     "element": "Electro"
+  },
+  {
+    "id": 10000149,
+    "name": "Anastasya",
+    "rarity": 5,
+    "weapon": "Bow",
+    "element": "Cryo"
   },
   {
     "id": 10000150,

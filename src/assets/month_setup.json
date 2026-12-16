@@ -1,5 +1,13 @@
 [
   {
+    "name": "2027/01",
+    "month": 1,
+    "year": 2027,
+    "elements": ["Electro", "Cryo", "Anemo"],
+    "starting_characters": ["Yae Miko", "Beidou", "Sandrone", "Charlotte", "Yumemizuki Mizuki", "Jahoda"],
+    "special_characters": ["Nicole", "Durin", "Xilonen", "Aino"]
+  },
+  {
     "name": "2026/12",
     "month": 12,
     "year": 2026,
